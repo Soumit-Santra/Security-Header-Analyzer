@@ -1,0 +1,7 @@
+aiohttp
+httpx
+rich
+reportlab
+beautifulsoup4
+lxml
+dnspython
